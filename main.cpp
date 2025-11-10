@@ -1,9 +1,10 @@
-#include <iostream>
+#include <stdio.h>
 #include "include/server.h"
 
+#define PORT 5000    
 
 int main() {
-    std::cout << "Server is running on http://localhost:8080" << std::endl;
+    printf("Server is running in http://localhost:%d\n", PORT);
     start_http_server();
     return 0;
 }
